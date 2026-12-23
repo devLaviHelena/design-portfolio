@@ -1,0 +1,23 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #300b32;
+  font-family: Arial, sans-serif;
+}
+
+.portfolio {
+  width: 100%;
+  min-height: 100vh;
+  padding: 20px;
+}

@@ -1,0 +1,45 @@
+/* home */
+.home{
+    width: 100%;
+    min-height: calc(100vh - 40px);
+    background-color: #300b32;
+    border: 1px solid #f3e5bd;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.home-title{
+    color: #f3e5bd;
+    text-align: center;
+    text-transform: lowercase;
+}
+.home-subtitle{
+    display: block;
+    font-size: clamp(1.5rem, 4vw, 3rem);
+    font-weight: bold;
+    text-align: left;
+    margin-bottom: -15px;
+}
+.home-title h1{
+    font-size: clamp(4rem, 12vw, 10rem);
+    font-weight: 900;
+    line-height: 0.9;
+    letter-spacing: -6px;
+}
+.home-email{
+    position: absolute;
+    bottom: 35px;
+    color: #f3e5bd;
+    font-size: 10px;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+/* responsives */
+@media (max-width: 600px) {
+    .home-title h1{
+        letter-spacing: -3px;
+    }
+}
