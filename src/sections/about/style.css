@@ -1,13 +1,22 @@
 .about {
+    position: relative;
     width: 100%;
     min-height: calc(100vh - 40px);
-    background-color: #351c18;
-    color: #f3e5bd;
+    background-color: var(--brown);
+    color: var(--beige);
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 5%;
     padding: 6% 8%;
+}
+
+.about-label{
+    position: absolute;
+    top: 25px;
+    left: 5%;
+    font-size: 12px;
+    font-weight: bold;
 }
 
 .about-image{
@@ -43,8 +52,9 @@
 }
 
 .about-title{
-    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-family: 'Alfa Slab One', serif;
     font-size: clamp(3rem,6vw,6rem);
+        letter-spacing: 1px;
     line-height: 0.85;
     font-weight: 900;
 }
@@ -58,10 +68,16 @@
     line-height: 1.7;
 }
 
-.about-skills{
-    font-size: 10px;
-    font-weight: bold;
-    letter-spacing: 1px;
+.about-tools{
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-top: 25px;
+}
+.about-tools img{
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
 }
 
 @media (max-width: 700px) {

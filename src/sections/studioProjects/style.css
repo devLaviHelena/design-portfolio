@@ -1,0 +1,52 @@
+
+.studio-projects {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    background-color: var(--beige);
+    padding: 35px 5%;
+    color: var(--purple);
+    overflow: hidden;
+}
+
+.studio-label {
+    position: absolute;
+    top: 25px;
+    left: 5%;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.studio-title {
+    position: relative;
+    z-index: 2;
+    margin: 65px 0 125px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 900;
+    text-align: center;
+    color:var(--purple);
+    -webkit-text-stroke: 2px var(--beige);
+    paint-order: stroke fill;
+    text-shadow: 2px 3px 0 var(--brown);
+}
+
+.studio-band {
+    position: absolute;
+    top: 34%;
+    left: -10%;
+    width: 125%;
+    height: 48%;
+    background-color: var(--brown);
+    transform: rotate(10deg);
+    transform-origin: center;
+    z-index: 0;
+}
+
+
+
+@media (max-width: 700px) {
+    .studio-title {
+        margin-bottom: 90px;
+    }
+}

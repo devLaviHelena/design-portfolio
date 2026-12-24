@@ -1,53 +1,56 @@
-.summary{
+.summary {
     width: 100%;
     min-height: calc(100vh - 40px);
-    background-color: #f3e5bd;
-    color:#300b32;
+    background-color: var(--beige);
+    color: var(--purple);
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 8% 10%;
 }
 
-.summary-title h2{
-    font-family: georgia, serif;
+.summary-title h2 {
+    font-family: 'Alfa Slab One', serif;
     font-size: clamp(6rem, 13vw, 12rem);
     font-weight: 900;
-    line-height: 0.75;
-    letter-spacing: -10px;
+    line-height: 0.82;
+    letter-spacing: 1px;
 }
 
-.summary-nav{
+.summary-nav {
     display: flex;
     flex-direction: column;
     gap: 20px;
 }
 
-.summary-nav a{
-    font-family: georgia, serif;
+.summary-nav a {
+    font-family: 'Alfa Slab One', serif;
     font-size: clamp(1.2rem, 2vw, 2rem);
     font-weight: bold;
     text-decoration: none;
-    color:#300b32;
+    color: var(--purple);
     transition: opacity 0.3s ease;
 }
-.summary-nav a:hover{
+
+.summary-nav a:hover {
     opacity: 0.5;
 }
 
 @media (max-width: 600px) {
-    .summary{
+    .summary {
         flex-direction: column;
         justify-content: center;
         align-items: flex-start;
         gap: 50px;
         padding: 12%;
     }
-    .summary-title h2{
+
+    .summary-title h2 {
         font-size: 6rem;
         letter-spacing: -5px;
     }
-    .summary-nav{
+
+    .summary-nav {
         gap: 15px;
     }
 }

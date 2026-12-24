@@ -1,0 +1,68 @@
+.banner-projects {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    padding: 35px 5%;
+    background-color: var(--purple);
+    color: var(--beige);
+    overflow: hidden;
+}
+
+.banner-label {
+    position: absolute;
+    top: 25px;
+    left: 5%;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.banner-heading {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    margin-top: 65px;
+}
+
+.banner-heading h2 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: clamp(2rem, 3vw, 3rem);
+    font-weight: 900;
+    text-shadow: 3px 3px 0 var(--beige-shadow);
+    margin-bottom: 12px;
+}
+
+.banner-heading p {
+    max-width: 450px;
+    margin: 0 auto;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.banner-band {
+    position: absolute;
+    top: 57%;
+    left: 0;
+    width: 100%;
+    height: 23%;
+    background-color:var(--beige);
+    z-index: 0;
+}
+
+.banner-projects .projects-carousel {
+    margin-top: 150px;
+}
+
+@media (max-width: 750px) {
+    .banner-projects {
+        padding-bottom: 60px;
+    }
+
+    .banner-projects .projects-carousel {
+        margin-top: 100px;
+    }
+
+    .banner-band {
+        top: 55%;
+        height: 30%;
+    }
+}

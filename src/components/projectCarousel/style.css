@@ -1,0 +1,72 @@
+.project-carousel {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.carousel-gallery {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    padding: 50px 25px 25px;
+}
+
+.carousel-gallery::-webkit-scrollbar {
+    display: none;
+}
+
+.carousel-gallery .project-card {
+    scroll-snap-align: center;
+}
+
+.carousel-arrow {
+    position: absolute;
+    z-index: 3;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 100%;
+    background: var(--beige);
+    color: var(--purple);
+    font-size: 32px;
+    cursor: pointer;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel-arrow-left {
+    left: 0;
+}
+
+.carousel-arrow-right {
+    right: -0;
+}
+
+.carousel-arrow:hover {
+    opacity: 0.7;
+}
+
+@media (max-width:700px) {
+    .carousel-gallery {
+        gap: 35px;
+    }
+
+    .carousel-arrow {
+        width: 34px;
+        height: 34px;
+        font-size: 27px;
+    }
+}
+

@@ -1,4 +1,4 @@
-
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&display=swap');
 
 * {
   margin: 0;
@@ -9,15 +9,25 @@
 
 html {
   scroll-behavior: smooth;
+  width: 100%;
 }
 
 body {
-  background-color: #300b32;
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--purple);
   font-family: Arial, sans-serif;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+#root{
+  width: 100%;
+  min-height: 100vh;
 }
 
 .portfolio {
   width: 100%;
   min-height: 100vh;
-  padding: 20px;
+  padding: 0;
 }

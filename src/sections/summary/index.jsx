@@ -5,16 +5,16 @@ function Summary() {
     <section className="summary" id="summary">
 
       <div className="summary-title">
-        <h2>SUM <br/> MARY</h2>
-    </div>
+        <h2>SUM <br /> MARY</h2>
+      </div>
 
-    <nav className="summary-nav">
+      <nav className="summary-nav">
         <a href="#about">about me</a>
-        <a href="#projects-one">projects I</a>
+        <a href="#studio-projects">projects I</a>
         <a href="#projects-two">projects II</a>
         <a href="#beginning">the beginning</a>
         <a href="#contacts">contacts</a>
-    </nav>
+      </nav>
     </section>
   )
 }
